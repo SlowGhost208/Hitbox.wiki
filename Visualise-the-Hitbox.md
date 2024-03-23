@@ -16,7 +16,8 @@ end
 ### Step 3
 Use this code inside a [LocalScript](https://create.roblox.com/docs/reference/engine/classes/LocalScript) to detect the remote event being fired.
 ```lua
-VTH.OnClientEvent:Connect(function(CFrame : CFrame, Size : Vector3)
+Remotes.Debug.OnClientEvent:Connect(function(CFrame : CFrame, Size : Vector3)
+	-- Use a part to visualise the hitbox.
 	local Visual = Instance.new("Part")
 	Visual.Anchored = true 
 	Visual.CanCollide = false
