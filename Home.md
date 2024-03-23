@@ -2,7 +2,7 @@
 The hitbox module MUST be run on server side.
 
 # Examples
-Here's a simple example of the usage of the module.
+Here's an example of the usage of the module.
 ```lua
 local Hitbox = HitboxModule.new(Char)
 Hitbox.Size = Vector3.new(10,5,12)
