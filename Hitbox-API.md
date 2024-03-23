@@ -18,5 +18,5 @@ The HitboxObject position from Character's RootPart.
 A timer for HitboxObject to stay.
 
 # Events
-### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnHit ( _[Model](https://create.roblox.com/docs/reference/engine/classes/Model)_ TargetCharacter, [Humanoid](https://create.roblox.com/docs/reference/engine/classes/Model) TargetHumanoid, _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ TargetRootPart )
+### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnHit ( _[Model](https://create.roblox.com/docs/reference/engine/classes/Model)_ TargetCharacter, _[Humanoid](https://create.roblox.com/docs/reference/engine/classes/Model)_ TargetHumanoid, _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ TargetRootPart )
 Fires when a target touches the HitboxObject.
