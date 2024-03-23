@@ -5,6 +5,7 @@ Create a remote event anywhere, but for this tutorial i will place it on Replica
 
 ### Step 2
 Place this code inside the HitboxModule.
+**NOTE: If the module is used on server side, everyone else will be able to see the hitboxes.**
 ```lua
 if Players:GetPlayerFromCharacter(Char) then
 	Remotes.Debug:FireClient(Players:GetPlayerFromCharacter(Char), FinalHitboxCFrame, self.Size)
