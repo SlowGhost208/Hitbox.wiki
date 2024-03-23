@@ -3,7 +3,7 @@
 If true, then whenever the Character walks the hitbox will move in front of their RootPart
 
 ### _[boolean](https://create.roblox.com/docs/luau/booleans)_ AllowMultiHit
-If true, the hitbox will be able to detect more than 1 targets. Else, the hitbox will stop upon contacting a single target.
+If true, the hitbox will be able to detect more than one targets. Otherwise if not, the hitbox will stop upon hitting a single target.
 
 ### _[boolean](https://create.roblox.com/docs/luau/booleans)_ IgnoreIFrames
 This is a miscellaneous property of which it will detect if the target has the Attribute "IFrames". If true, it ignores targets that has the Attribute "IFrame" and continue its function.
