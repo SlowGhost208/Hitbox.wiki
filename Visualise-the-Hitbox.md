@@ -5,7 +5,6 @@ Create a remote event anywhere, but for this tutorial i will place it on Replica
 
 ### Step 2
 Place this code inside the HitboxModule.
-**NOTE: If the module is used on server side, everyone else will be able to see the hitboxes.**
 ```lua
 if Players:GetPlayerFromCharacter(Char) then
 	Remotes.Debug:FireClient(Players:GetPlayerFromCharacter(Char), FinalHitboxCFrame, self.Size)
@@ -14,6 +13,7 @@ end
 
 ![image](https://github.com/SlowGhost208/Hitbox/assets/61070584/98ec6fd3-0e30-45f3-addb-529de30714a7)
 
+> **NOTE: If the module is used on server side, everyone else will be able to see the hitboxes.**
 ### Step 3
 Use this code inside a [LocalScript](https://create.roblox.com/docs/reference/engine/classes/LocalScript) to detect the remote event being fired.
 ```lua
