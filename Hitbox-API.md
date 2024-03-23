@@ -14,7 +14,7 @@ The HitboxObject size.
 ### _[CFrame](https://create.roblox.com/docs/reference/engine/datatypes/CFrame)_ Offset
 The HitboxObject position from Character's RootPart.
 
-### [numbers](https://create.roblox.com/docs/luau/numbers) HitboxTime
+### _[numbers](https://create.roblox.com/docs/luau/numbers)_ HitboxTime
 A timer for HitboxObject to stay.
 
 # Events
