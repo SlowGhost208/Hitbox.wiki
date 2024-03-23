@@ -14,3 +14,6 @@ Hitbox.OnHit:Connect(function(EnemyChar : Model, EnemyHumanoid : Humanoid, Enemy
 	EnemyHumanoid:TakeDamage(4) -- Damages the EnemyHumanoid health by 4.
 end)
 ```
+
+# Documentation
+[Index and API](https://github.com/SlowGhost208/Hitbox/wiki/Hitbox-Index)
