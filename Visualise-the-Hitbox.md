@@ -1,5 +1,5 @@
 ### Step 1
-Create a remote event anywhere, but for this tutorial i will place it on ReplicatedStorage inside a folder called "Remotes".
+Create a remote event anywhere, but for this tutorial I will place it on ReplicatedStorage inside a folder called "Remotes".
 
 ![image](https://github.com/SlowGhost208/Hitbox/assets/61070584/95093f8b-fc08-4965-a086-b3f46425113b)
 
